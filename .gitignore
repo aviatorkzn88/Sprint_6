@@ -205,3 +205,27 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Временные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# Кэш тестов
+.pytest_cache/
+
+# Результаты Allure
+allure_results/
+
+# Кэш драйвера
+.wdm/
+
