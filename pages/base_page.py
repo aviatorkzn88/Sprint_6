@@ -20,7 +20,14 @@ class BasePage:
 
     def scroll_to_element(self, locator):
         element = self.driver.find_element(*locator)
+        # Исправленный JS-скрипт с индексом [0]
         self.driver.execute_script("arguments[0].scrollIntoView();", element)
+
+    def open_url(self, url):
+        self.driver.get(url)
+
+    def get_current_url(self):
+        return self.driver.current_url
 
     def switch_to_next_window(self):
         self.driver.switch_to.window(self.driver.window_handles[-1])
